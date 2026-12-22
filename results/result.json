@@ -1,0 +1,17 @@
+{
+ "name": "pano_mask2former",
+ "group": "PANO",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not better than the trivial reference",
+ "metric": "AP50 (11-pt)",
+ "value": 0.0904,
+ "chance": 0.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.006,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-16 15:14",
+ "notes": "car 0.168, pedestrian 0.013 (COCO 'car' / 'person'); boxes from predicted instance masks"
+}
